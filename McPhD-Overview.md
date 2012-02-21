@@ -1,0 +1,3 @@
+MCPHD is a Monte Carlo neutrino transport code written in Haskell. MCPHD has been undertaken as part of the [Parallel GHC Project](http://www.haskell.org/haskellwiki/Parallel_GHC_Project).
+
+The package consists of two fairly orthogonal efforts: a framework (written by Mike Buksas) that aims for generality and wide applicability; and a basic implementation of MC transport for neutrinos in low neutrino density situations, with 1D spherical geometry and simple cross sections (written by Tim Kelley). 

@@ -45,4 +45,3 @@ Other events are stochastic: we select a random distance to interaction (the dis
 
 ## Event application
 We need to update the state of the particle, and tally what happened in the event.
-The tally of all the events is the goal of the simulation.

@@ -1,6 +1,6 @@
 The "basic" package is our simple neutrino Monte Carlo application. It simulates the transport of neutrinos in one dimensional, spherical coordinates. Collisions are computed in the material co-moving frame, while particles are tracked and events are tallied in the laboratory frame. 
 
-# Configure and build
+## Configure and build
 Configure and build via cabal
 
 `cabal configure -O2`
@@ -13,7 +13,7 @@ More options:
 
 `cabal configure -O2 -threaded`
 
-# run it!
+## run it!
 `$ mkdir -p runs/O2`
 `$ cd runs/O2`
 `$ ln -s ../../dist/build/black-hole/black-hole`

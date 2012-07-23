@@ -27,7 +27,7 @@ In certain high density, high energy applications, such as a massive star collap
 One method of simulating neutrino transport is with Monte Carlo. We generate a batch of particles, then for each particle, we iterate the following process:
 1. decide the next event: what will happen, and where will it happen;
 2. apply the event: move the particle to the event site, change its state, and record (tally) the event.
-until the particle is absorbed, escapes the problem domain, or until it reaches a timeout.
+until the particle is absorbed, escapes the problem domain, or until it reaches a timeout. The tally of all the events of all the particles is the goal of the simulation. This tells us how much energy and momentum are exchanged between the material and the neutrinos, for instance. Another goal is to produce a histogram (binned by energy) of all particles escaping the star--this is what we might expect to measure here on earth.
 
 While computationally expensive, this has some nice properties:
 * Freedom in generating particles, as well as modeling and computing scattering/interaction cross sections;

@@ -6,6 +6,6 @@ The package consists of two fairly orthogonal efforts: a framework (written by M
 
 Since ~September, 2011, most of the action has been in basic. We're implementing a reasonably capable 1D neutrino MC code. We use both SMP parallelism and MPI distributed parallelism. Performance ain't bad--on any given day, we're not far from the performance of NuT, a C++ code with very similar functionality.
 
-Since November-December, 2011, most of the development action has been on the 'philox' branch. This branch represents a switch to 'Philox', one of the counter-based pseudorandom number generators detailed in Salmon et al. (SC 11). This was originally done outside the default branch as the latter uses a State monad for the RNG; we wanted to explore Philox without the added complication of the Rnd monad. Merging back is on the TO-DO list.
+Since November-December, 2011, most of the development progress has been on the 'philox' branch. This branch represents a change to the "philox" counter-based pseudorandom number generators detailed in Salmon et al. (SC 11). This was originally done outside the default branch as the latter uses a State monad for the RNG; we wanted to explore Philox without the added complication of the Rnd monad. Merging back is on the TO-DO list.
 
 The framework is currently on hiatus--it will be resumed when Mike gets back to it.
